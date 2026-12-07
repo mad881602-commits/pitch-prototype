@@ -14,6 +14,15 @@
   #boot{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
     color:#dfe8f2;font:600 14px/1.4 system-ui,-apple-system,sans-serif;letter-spacing:.04em}
 </style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+  }
+}
+</script>
 </head>
 <body>
 <div id="boot">Loading pitch...</div>
@@ -24,6 +33,6 @@ document.addEventListener('DOMContentLoaded', function () {
     if (document.querySelector('canvas')) { b.style.display = 'none'; clearInterval(t); }
   }, 120);
 });</script>
-<script src="./app.js"></script>
+<script type="module" src="./app.js"></script>
 </body>
 </html>
